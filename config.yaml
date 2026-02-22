@@ -1,0 +1,5 @@
+api:
+  url: "https://jsonplaceholder.typicode.com/users"
+
+database:
+  name: "users.db"
